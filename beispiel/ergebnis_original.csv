@@ -1,66 +1,66 @@
-Seite;Bezeichnung;Zeitraum;Wert
-3;Umsatzerlöse;2024;48.316.275 €
-3;Umsatzerlöse, Veränderung zum Vorjahr;2024;+7,4 %
-3;EBIT-Marge;2024;9,83 %
-3;EBIT-Marge;2023;8,16 %
-3;Mitarbeitende im Jahresdurchschnitt;2024;312
-3;Umsatzerlöse;2023;44.987.221 €
-3;Zuwachs im Segment Gezeitentechnik;2024;2,1 Mio. €
-3;Auftragseingang;31.12.2024;51,7 Mio. €
-3;Betriebsergebnis;2023;3.670.957 €
-3;Betriebsergebnis;2024;4.749.490 €
-3;Einmalaufwendungen für den Umzug des Lagers;2024;385.600 €
-3;Umsatzerlöse (in EUR);2024;48.316.275
-3;Umsatzerlöse (in EUR);2023;44.987.221
-3;Umsatzerlöse, Veränderung;2024/2023;7,40 %
-3;Sonstige betriebliche Erträge (in EUR);2024;612.804
-3;Sonstige betriebliche Erträge (in EUR);2023;733.519
-3;Sonstige betriebliche Erträge, Veränderung;2024/2023;-16,46 %
-3;Materialaufwand (in EUR);2024;-24.118.932
-3;Materialaufwand (in EUR);2023;-23.406.118
-3;Materialaufwand, Veränderung;2024/2023;3,05 %
-3;Personalaufwand (in EUR);2024;-15.874.366
-3;Personalaufwand (in EUR);2023;-14.791.240
-3;Personalaufwand, Veränderung;2024/2023;7,32 %
-3;Abschreibungen (in EUR);2024;-1.906.415
-3;Abschreibungen (in EUR);2023;-1.822.037
-3;Abschreibungen, Veränderung;2024/2023;4,63 %
-3;Sonstige betriebliche Aufwendungen (in EUR);2024;-2.279.876
-3;Sonstige betriebliche Aufwendungen (in EUR);2023;-2.030.388
-3;Sonstige betriebliche Aufwendungen, Veränderung;2024/2023;12,29 %
-3;Betriebsergebnis EBIT (in EUR);2024;4.749.490
-3;Betriebsergebnis EBIT (in EUR);2023;3.670.957
-3;Betriebsergebnis EBIT, Veränderung;2024/2023;29,38 %
-4;Bilanzsumme;31.12.2024;36.482 T€
-4;Bilanzsumme;31.12.2023;33.915 T€
-4;Eigenkapitalquote;2024;41,6 %
-4;Eigenkapitalquote;2023;39,2 %
-4;Liquide Mittel;31.12.2024;5.208 T€
-4;Immaterielle Vermögensgegenstände (in TEUR);31.12.2024;1.284
-4;Immaterielle Vermögensgegenstände (in TEUR);31.12.2023;1.407
-4;Sachanlagen (in TEUR);31.12.2024;14.963
-4;Sachanlagen (in TEUR);31.12.2023;13.852
-4;Vorräte (in TEUR);31.12.2024;8.316
-4;Vorräte (in TEUR);31.12.2023;8.094
-4;Forderungen (in TEUR);31.12.2024;6.711
-4;Forderungen (in TEUR);31.12.2023;6.258
-4;Liquide Mittel (in TEUR);31.12.2024;5.208
-4;Liquide Mittel (in TEUR);31.12.2023;4.304
-4;Bilanzsumme (in TEUR);31.12.2024;36.482
-4;Bilanzsumme (in TEUR);31.12.2023;33.915
-4;Umsatz Gezeitentechnik (in Mio. €);2024;19,2
-4;Umsatz Messgeräte (in Mio. €);2024;14,1
-4;Umsatz Wartung (in Mio. €);2024;10,6
-4;Umsatz Sonstiges (in Mio. €);2024;4,4
-5;Erwartete Umsatzerlöse, Untergrenze;2025;50 Mio. €
-5;Erwartete Umsatzerlöse, Obergrenze;2025;53 Mio. €
-5;Erwartete EBIT-Marge, mindestens;2025;10,0 %
-5;Geplante Investitionen;2025;2,75 Mio. €
-5;Investition in die zweite Prüfhalle;2025;1.350.000 €
-5;Nutzfläche der zweiten Prüfhalle;2025;2.400 m²
-5;Investitionsdarlehen Lager, Restschuld;2024;2.850.000,00 €
-5;Investitionsdarlehen Lager, Zinssatz;2024;2,35 %
-5;Betriebsmittellinie, Restschuld;2024;640.215,37 €
-5;Betriebsmittellinie, Zinssatz;2024;4,90 %
-5;Jahresüberschuss;2024;3.218.744,06 €
-5;Ausschüttung an die Gesellschafter;2024;1.500.000 €
+Seite,Bezeichnung,Zeitraum,Wert
+3,Umsatzerlöse,2024,48.316.275 €
+3,"Umsatzerlöse, Veränderung zum Vorjahr",2024,"+7,4 %"
+3,EBIT-Marge,2024,"9,83 %"
+3,EBIT-Marge,2023,"8,16 %"
+3,Mitarbeitende im Jahresdurchschnitt,2024,312
+3,Umsatzerlöse,2023,44.987.221 €
+3,Zuwachs im Segment Gezeitentechnik,2024,"2,1 Mio. €"
+3,Auftragseingang,31.12.2024,"51,7 Mio. €"
+3,Betriebsergebnis,2023,3.670.957 €
+3,Betriebsergebnis,2024,4.749.490 €
+3,Einmalaufwendungen für den Umzug des Lagers,2024,385.600 €
+3,Umsatzerlöse (in EUR),2024,48.316.275
+3,Umsatzerlöse (in EUR),2023,44.987.221
+3,"Umsatzerlöse, Veränderung",2024/2023,"7,40 %"
+3,Sonstige betriebliche Erträge (in EUR),2024,612.804
+3,Sonstige betriebliche Erträge (in EUR),2023,733.519
+3,"Sonstige betriebliche Erträge, Veränderung",2024/2023,"-16,46 %"
+3,Materialaufwand (in EUR),2024,-24.118.932
+3,Materialaufwand (in EUR),2023,-23.406.118
+3,"Materialaufwand, Veränderung",2024/2023,"3,05 %"
+3,Personalaufwand (in EUR),2024,-15.874.366
+3,Personalaufwand (in EUR),2023,-14.791.240
+3,"Personalaufwand, Veränderung",2024/2023,"7,32 %"
+3,Abschreibungen (in EUR),2024,-1.906.415
+3,Abschreibungen (in EUR),2023,-1.822.037
+3,"Abschreibungen, Veränderung",2024/2023,"4,63 %"
+3,Sonstige betriebliche Aufwendungen (in EUR),2024,-2.279.876
+3,Sonstige betriebliche Aufwendungen (in EUR),2023,-2.030.388
+3,"Sonstige betriebliche Aufwendungen, Veränderung",2024/2023,"12,29 %"
+3,Betriebsergebnis EBIT (in EUR),2024,4.749.490
+3,Betriebsergebnis EBIT (in EUR),2023,3.670.957
+3,"Betriebsergebnis EBIT, Veränderung",2024/2023,"29,38 %"
+4,Bilanzsumme,31.12.2024,36.482 T€
+4,Bilanzsumme,31.12.2023,33.915 T€
+4,Eigenkapitalquote,2024,"41,6 %"
+4,Eigenkapitalquote,2023,"39,2 %"
+4,Liquide Mittel,31.12.2024,5.208 T€
+4,Immaterielle Vermögensgegenstände (in TEUR),31.12.2024,1.284
+4,Immaterielle Vermögensgegenstände (in TEUR),31.12.2023,1.407
+4,Sachanlagen (in TEUR),31.12.2024,14.963
+4,Sachanlagen (in TEUR),31.12.2023,13.852
+4,Vorräte (in TEUR),31.12.2024,8.316
+4,Vorräte (in TEUR),31.12.2023,8.094
+4,Forderungen (in TEUR),31.12.2024,6.711
+4,Forderungen (in TEUR),31.12.2023,6.258
+4,Liquide Mittel (in TEUR),31.12.2024,5.208
+4,Liquide Mittel (in TEUR),31.12.2023,4.304
+4,Bilanzsumme (in TEUR),31.12.2024,36.482
+4,Bilanzsumme (in TEUR),31.12.2023,33.915
+4,Umsatz Gezeitentechnik (in Mio. €),2024,"19,2"
+4,Umsatz Messgeräte (in Mio. €),2024,"14,1"
+4,Umsatz Wartung (in Mio. €),2024,"10,6"
+4,Umsatz Sonstiges (in Mio. €),2024,"4,4"
+5,"Erwartete Umsatzerlöse, Untergrenze",2025,50 Mio. €
+5,"Erwartete Umsatzerlöse, Obergrenze",2025,53 Mio. €
+5,"Erwartete EBIT-Marge, mindestens",2025,"10,0 %"
+5,Geplante Investitionen,2025,"2,75 Mio. €"
+5,Investition in die zweite Prüfhalle,2025,1.350.000 €
+5,Nutzfläche der zweiten Prüfhalle,2025,2.400 m²
+5,"Investitionsdarlehen Lager, Restschuld",2024,"2.850.000,00 €"
+5,"Investitionsdarlehen Lager, Zinssatz",2024,"2,35 %"
+5,"Betriebsmittellinie, Restschuld",2024,"640.215,37 €"
+5,"Betriebsmittellinie, Zinssatz",2024,"4,90 %"
+5,Jahresüberschuss,2024,"3.218.744,06 €"
+5,Ausschüttung an die Gesellschafter,2024,1.500.000 €

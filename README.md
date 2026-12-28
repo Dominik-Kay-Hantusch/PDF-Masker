@@ -42,7 +42,7 @@ Dieselbe Seite wie oben, jetzt maskiert: Aus 48.316.275 € Umsatz sind überall
 | EBIT-Marge 2024 | 9,12 % | 9,83 % |
 | Auftragseingang zum 31.12.2024 | 29,6 Mio. € | 51,7 Mio. € |
 
-Alle Dateien dieses Durchlaufs liegen im Ordner [beispiel](beispiel): Original, maskiertes PDF, Antwort der KI und Ergebnis mit den echten Zahlen. Nur die Mapping-Datei fehlt, und das mit Absicht.
+Alle Dateien dieses Durchlaufs liegen im Ordner [beispiel](beispiel): Original, maskiertes PDF, Antwort der KI und Ergebnis mit den echten Zahlen. Die beiden Tabellen sind mit Komma statt Semikolon getrennt, damit GitHub sie anzeigt. Nur die Mapping-Datei fehlt, und das mit Absicht.
 
 ## So kommt es im Team an
 - **Fenster statt Konsole:** Wer noch nie einen Befehl eingetippt hat, sieht hier den Bericht, sieht jede Ersetzung und kann jede Entscheidung zurücknehmen. Das nimmt Berührungsängste.
